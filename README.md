@@ -1,48 +1,65 @@
 # Bomb Defusal Game
 
-An academic desktop game project built with Python and Pygame. The player works through a timed bomb-defusal puzzle with interactive screens and visual clues.
+A Python-based game built with **Pygame**, focused on teamwork, communication, and problem-solving under time pressure.
 
-## Features
+## Overview
 
-- Interactive Pygame interface
-- Timed gameplay
-- Multiple puzzle and instruction screens
-- Custom visual assets
+Bomb Defusal Game is designed as a cooperative multiplayer experience. One player takes the role of the bomb defuser, while the other players act as instructors, guiding the defuser through the challenges. Players must communicate effectively and work together to complete the task before the countdown reaches zero.
 
-## Technology
+## Key Features
 
-- Python 3
-- Pygame
+- **Multiplayer Gameplay:** Designed for players to work together to defuse a virtual bomb.
+- **Role Assignment:** Players take on the roles of bomb defuser and instructor.
+- **Real-Time Communication:** Instructors provide guidance through voice chat or text messaging.
+- **Countdown Timer:** Adds time pressure and urgency to each challenge.
+- **Randomized Challenges:** Procedurally generated scenarios offer variety across playthroughs.
 
-## Run locally
+## Technologies Used
 
-1. Install Python 3.
-2. From the repository root, install the dependency:
+- **Programming Language:** Python
+- **Game Development Framework:** Pygame
+- **IDE:** PyCharm
+
+## System Requirements
+
+- Windows, macOS, or Linux
+- Python 3.x
+- Pygame library installed
+- Desktop or laptop recommended
+
+## Installation and Setup
+
+1. Clone or download this repository.
+2. Make sure Python 3.x is installed.
+3. Install Pygame:
 
    ```bash
-   python -m pip install -r requirements.txt
+   pip install pygame
    ```
-
-3. Start the game:
+4. Open the project folder.
+5. Run the game:
 
    ```bash
-   python bomb_defusal_game.py
+   python Bomb_Defusal_game.py
    ```
 
-Run it from the repository root so the game can find its image and sound assets.
+Alternatively, run the executable file if one is included in the project.
 
-## Project structure
+## Development
 
-- `bomb_defusal_game.py` — main game
-- `requirements.txt` — Python dependency
-- Asset files in the repository root — images and other media used by the game
+The game was developed using Python and the Pygame library, which provides the functionality required to create 2D games. PyCharm was used as the development environment.
 
-The repository also contains smaller Python practice programs from the same learning period; the main game entry point is listed above.
+## Future Enhancements
 
-## Academic context
+- Introduce additional gameplay modes and challenges.
+- Improve graphics and sound effects.
+- Expand cross-platform compatibility.
+- Implement or enhance online multiplayer functionality to allow players in different locations to connect and play together.
 
-Created as an academic project. Add course, term, teammate names, and your specific contribution here before using this repository as a resume sample.
+## Conclusion
 
-## Limitations
+Bomb Defusal Game explores cooperative gameplay by combining communication, teamwork, and time-based challenges. It provides an interactive gaming experience where players must coordinate their efforts and solve challenges under pressure.
 
-This is a learning project. Review the code and asset licenses before reuse or redistribution.
+## Disclaimer
+
+This project is intended for entertainment purposes only. It does not endorse or encourage real-life bomb defusal activities. Safety first!
